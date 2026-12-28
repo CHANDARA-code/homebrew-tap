@@ -1,9 +1,9 @@
 cask "a2a-panel-beta" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.6.0-rc.1"
-  sha256 arm:   "ac5b9391cdd8db411eb941937e00e466a149a3605951cdef143a050c232c115a",
-         intel: "ae16c0f6c92e2e1445e05dbba9c9e99627f18bd2e9fdb45a5725f4150f801cd6"
+  version "0.6.0-rc.2"
+  sha256 arm:   "ba30d899d86e0139b2ee6d0527ee2cc32e3090d1f18d18f6b3ed898ddc7d55d0",
+         intel: "1e993ae6e1a429f7ff15a9eb5433bc5ffe07480a09e3b37c18dc29ab0f2fad90"
 
   url "https://github.com/CHANDARA-code/a2a-panel/releases/download/v#{version}/A2A.Panel_#{version}_#{arch}.dmg"
   name "A2A Panel"
